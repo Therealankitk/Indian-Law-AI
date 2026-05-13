@@ -1,0 +1,12 @@
+streamlit
+torch
+transformers
+sentence-transformers
+faiss-cpu
+langchain
+langchain-core
+langchain-groq
+huggingface-hub
+numpy
+pydantic
+sentencepiece
